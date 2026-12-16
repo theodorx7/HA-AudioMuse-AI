@@ -1,0 +1,30 @@
+name: AudioMuse-AI
+version: "3.8.2"
+slug: audiomuse-ai
+description: >-
+  AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex: no metadata or external services required.
+image: ghcr.io/theodorx7/{arch}-ha-audiomuse-ai
+url: https://github.com/theodorx7/HA-AudioMuse-AI
+arch:
+  - aarch64
+  - amd64
+init: true
+startup: application
+boot: auto
+timeout: 60
+ports:
+  8000/tcp: 8000
+webui: http://[HOST]:[PORT:8000]
+watchdog: http://[HOST]:[PORT:8000]/api/health
+options:
+  db_host: null
+  db_port: 5432
+  db_user: audiomuse
+  db_password: null
+  db_name: audiomusedb
+schema:
+  db_host: str
+  db_port: port
+  db_user: str
+  db_password: password
+  db_name: str
