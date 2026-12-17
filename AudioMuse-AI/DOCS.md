@@ -4,6 +4,7 @@
   <a href="#donate"><img src="https://img.shields.io/static/v1?label=DONATE&message=USDT%20&labelColor=555&color=26A17B&style=for-the-badge" alt="DONATE USDT"></a> &thinsp; <a href="https://donate.stream/donate_6a8404d5ea133"><img src="https://img.shields.io/badge/DONAT.stream-fc0?style=for-the-badge&logo=heart&logoColor=white" alt="DONAT.stream"></a>
 </div>
 
+<br>
 
 This project is based on the original [AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI), an open-source and self-hosted tool that uses sonic analysis to rediscover forgotten songs in your music library and generate groove-aware playlists that also capture the meaning behind each track, without relying on metadata or external APIs.
 
@@ -29,7 +30,7 @@ To use AudioMuse-AI with Navidrome or Jellyfin, you need to install a plugin on 
 - [Jellyfin plugin](https://github.com/NeptuneHub/audiomuse-ai-plugin)
 
 
-<br/>
+<br>
 
 <a name="donate"></a>
 ## Support the project
