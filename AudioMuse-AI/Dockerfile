@@ -1,4 +1,4 @@
-FROM ghcr.io/neptunehub/audiomuse-ai:3.8.2
+FROM ghcr.io/neptunehub/audiomuse-ai:latest
 
 LABEL \
     org.opencontainers.image.title="Home Assistant App: AudioMuse-AI" \
