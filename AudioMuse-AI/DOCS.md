@@ -13,18 +13,6 @@ PostgreSQL 15 (only v15)
 for example: [Home assistant add-on: Postgres](https://github.com/alexbelgium/hassio-addons/tree/master/postgres_15)  
 
 
-## Installation
-### Click the button
-[![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](
-https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https://github.com/theodorx7/HA-AudioMuse-AI
-)
-### Or follow the manual steps
-1. Navigate in your Home Assistant frontend to <kbd>Settings</kbd> → <kbd>Apps</kbd> → <kbd>Install App</kbd> (bottom right).
-2. Click the 3-dots menu at upper right <kbd>⋮</kbd> → <kbd>Repositories</kbd> and add this repository's URL:  
-[https://github.com/theodorx7/HA-AudioMuse-AI](https://github.com/theodorx7/HA-AudioMuse-AI)
-3. Find and install the "AudioMuse-AI" app.
-
-
 ## Setup and Running
 1. Install PostgreSQL 15 
 2. Create a PostgreSQL database:  
