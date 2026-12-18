@@ -1,5 +1,5 @@
 name: AudioMuse-AI
-version: "3.8.2"
+version: "3.8.3"
 slug: audiomuse-ai
 description: >-
   AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex: no metadata or external services required.
