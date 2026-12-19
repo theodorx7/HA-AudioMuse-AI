@@ -65,9 +65,8 @@ BEP-20: <kbd>0x2a1581bcbd2dc64b9d0f494c636d1d5dacb898e6</kbd>
 POLYGON: <kbd>0x8051a1cf7a3b41221d723f7eae77d59d14fb275b</kbd>  
 TON: <kbd>EQBetln-nWakoK3LaTOn8l8oqnhNZgbVMHq_neSPPA6tS6nS</kbd>  
 
-<!-- 
+
 <br/>
 <a href="https://hits.sh/github.com/theodorx7/HA-AudioMuse-AI/">
   <img align="right" alt="Hits" src="https://hits.sh/github.com/theodorx7/HA-AudioMuse-AI.svg?style=for-the-badge&color=555555">
 </a>
--->
