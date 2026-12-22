@@ -1,0 +1,13 @@
+configuration:
+  db_host:
+    name: IP/хост сервера базы данных PostgreSQL
+    description: >-
+      Например: 192.168.1.30
+  db_port:
+    name: Порт подключения к БД
+  db_name:
+    name: Имя БД
+  db_user:
+    name: Пользователь БД
+  db_password:
+    name: Пароль БД
