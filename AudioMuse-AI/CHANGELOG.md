@@ -6,19 +6,16 @@
 
 <br/>
 
-- Update to latest version from NeptuneHub/AudioMuse-AI  
-  changelog: https://github.com/NeptuneHub/AudioMuse-AI/releases
+- Update to latest version from `NeptuneHub/AudioMuse-AI` – [release notes](https://github.com/NeptuneHub/AudioMuse-AI/releases)
 
 ## 3.8.4
 
-- Update to latest version from NeptuneHub/AudioMuse-AI  
-  changelog: https://github.com/NeptuneHub/AudioMuse-AI/releases
+- Update to latest version from `NeptuneHub/AudioMuse-AI` – [release notes](https://github.com/NeptuneHub/AudioMuse-AI/releases)
 
 ## 3.8.3
 
-- Update to latest version from NeptuneHub/AudioMuse-AI  
-  changelog: https://github.com/NeptuneHub/AudioMuse-AI/releases
+- Update to latest version from `NeptuneHub/AudioMuse-AI` – [release notes](https://github.com/NeptuneHub/AudioMuse-AI/releases)
 
 ## 3.8.2
 
-- Initial release: HA App wrapper for the original [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI).
+- Initial release: HA App wrapper for the original [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI)
