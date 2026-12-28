@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - "AudioMuse-AI/**"
+      - "AudioMuse-AI/config.yaml"
   workflow_dispatch:
 
 concurrency:
