@@ -11,3 +11,5 @@ configuration:
     name: Пользователь БД
   db_password:
     name: Пароль БД
+network:
+  8000/tcp: Веб-интерфейс AudioMuse-AI

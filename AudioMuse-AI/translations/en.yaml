@@ -11,3 +11,5 @@ configuration:
     name: Database user
   db_password:
     name: Database password
+network:
+  8000/tcp: AudioMuse-AI Web interface
